@@ -1,14 +1,14 @@
 {
- "maj": "2026-12-21",
- "depuis": "2025-12-21",
+ "maj": "2026-12-28",
+ "depuis": "2025-12-28",
  "source": "Open Prices (Open Food Facts), licence ODbL",
  "ingredients": {
   "avoine": {
    "base": "kg",
-   "n": 54,
-   "bas": 3.479,
+   "n": 63,
+   "bas": 3.478,
    "surgele": false,
-   "median": 4.25,
+   "median": 4.345,
    "enseignes": {
     "auchan": {
      "bas": 3.405,
@@ -16,6 +16,10 @@
     },
     "carrefour": {
      "bas": 3.78,
+     "n": 8
+    },
+    "inter": {
+     "bas": 3.18,
      "n": 8
     }
    }
@@ -32,16 +36,16 @@
      "n": 30
     },
     "carrefour": {
-     "bas": 1.433,
-     "n": 50
+     "bas": 1.425,
+     "n": 49
     },
     "leclerc": {
      "bas": 1.151,
      "n": 61
     },
     "monoprix": {
-     "bas": 1.284,
-     "n": 28
+     "bas": 1.286,
+     "n": 29
     }
    }
   },
@@ -57,8 +61,8 @@
      "n": 44
     },
     "inter": {
-     "bas": 1.79,
-     "n": 9
+     "bas": 1.837,
+     "n": 8
     },
     "leclerc": {
      "bas": 2.844,
@@ -76,10 +80,10 @@
   },
   "yaourt": {
    "base": "kg",
-   "n": 64,
-   "bas": 1.315,
+   "n": 66,
+   "bas": 1.345,
    "surgele": false,
-   "median": 2.218,
+   "median": 2.303,
    "enseignes": {
     "leclerc": {
      "bas": 1.137,
@@ -114,7 +118,7 @@
   },
   "oeuf": {
    "base": "piece",
-   "n": 374,
+   "n": 376,
    "bas": 0.265,
    "surgele": false,
    "median": 0.34,
@@ -129,7 +133,7 @@
     },
     "inter": {
      "bas": 0.272,
-     "n": 15
+     "n": 17
     },
     "leclerc": {
      "bas": 0.243,
@@ -148,7 +152,7 @@
   "thon": {
    "base": "kg",
    "n": 103,
-   "bas": 12.053,
+   "bas": 12.071,
    "surgele": false,
    "median": 16.208,
    "enseignes": {
@@ -165,15 +169,15 @@
      "n": 12
     },
     "leclerc": {
-     "bas": 10.831,
-     "n": 53
+     "bas": 10.962,
+     "n": 52
     }
    }
   },
   "maq": {
    "base": "kg",
-   "n": 204,
-   "bas": 13.883,
+   "n": 207,
+   "bas": 13.704,
    "surgele": false,
    "median": 19.381,
    "enseignes": {
@@ -182,16 +186,16 @@
      "n": 22
     },
     "carrefour": {
-     "bas": 13.787,
-     "n": 33
+     "bas": 13.644,
+     "n": 32
     },
     "leclerc": {
-     "bas": 12.393,
-     "n": 60
+     "bas": 12.357,
+     "n": 59
     },
     "superu": {
-     "bas": 13.164,
-     "n": 22
+     "bas": 12.655,
+     "n": 24
     }
    }
   },
@@ -226,10 +230,10 @@
   },
   "riz": {
    "base": "kg",
-   "n": 253,
-   "bas": 3.06,
+   "n": 254,
+   "bas": 3.05,
    "surgele": false,
-   "median": 5.409,
+   "median": 5.395,
    "enseignes": {
     "auchan": {
      "bas": 2.88,
@@ -240,16 +244,16 @@
      "n": 44
     },
     "inter": {
-     "bas": 3.0,
-     "n": 33
+     "bas": 3.01,
+     "n": 34
     },
     "leclerc": {
-     "bas": 1.565,
-     "n": 74
+     "bas": 1.555,
+     "n": 72
     },
     "superu": {
-     "bas": 3.62,
-     "n": 28
+     "bas": 3.505,
+     "n": 29
     }
    }
   },
@@ -330,10 +334,10 @@
   },
   "pchiche": {
    "base": "kg",
-   "n": 189,
-   "bas": 3.518,
+   "n": 192,
+   "bas": 3.542,
    "surgele": false,
-   "median": 5.725,
+   "median": 5.962,
    "enseignes": {
     "auchan": {
      "bas": 3.283,
@@ -348,8 +352,8 @@
      "n": 9
     },
     "leclerc": {
-     "bas": 2.933,
-     "n": 74
+     "bas": 2.967,
+     "n": 73
     },
     "superu": {
      "bas": 3.547,
@@ -359,8 +363,8 @@
   },
   "hrouge": {
    "base": "kg",
-   "n": 130,
-   "bas": 3.357,
+   "n": 131,
+   "bas": 3.36,
    "surgele": false,
    "median": 5.36,
    "enseignes": {
@@ -384,10 +388,10 @@
   },
   "tomate": {
    "base": "kg",
-   "n": 61,
-   "bas": 2.575,
+   "n": 66,
+   "bas": 2.708,
    "surgele": false,
-   "median": 4.231,
+   "median": 4.216,
    "enseignes": {
     "carrefour": {
      "bas": 1.833,
@@ -398,17 +402,17 @@
      "n": 12
     },
     "superu": {
-     "bas": 4.251,
-     "n": 14
+     "bas": 4.083,
+     "n": 15
     }
    }
   },
   "coco": {
    "base": "l",
-   "n": 181,
-   "bas": 5.315,
+   "n": 182,
+   "bas": 5.332,
    "surgele": false,
-   "median": 6.925,
+   "median": 6.953,
    "enseignes": {
     "auchan": {
      "bas": 5.947,
@@ -434,18 +438,18 @@
   },
   "surg": {
    "base": "kg",
-   "n": 130,
-   "bas": 2.19,
+   "n": 132,
+   "bas": 2.192,
    "surgele": false,
-   "median": 3.375,
+   "median": 3.325,
    "enseignes": {
     "carrefour": {
-     "bas": 3.163,
-     "n": 32
+     "bas": 3.083,
+     "n": 31
     },
     "inter": {
-     "bas": 1.91,
-     "n": 11
+     "bas": 1.966,
+     "n": 12
     },
     "leclerc": {
      "bas": 2.062,
@@ -482,17 +486,17 @@
      "n": 18
     },
     "leclerc": {
-     "bas": 7.235,
-     "n": 93
+     "bas": 7.217,
+     "n": 92
     }
    }
   },
   "jambon": {
    "base": "kg",
-   "n": 137,
+   "n": 138,
    "bas": 13.8,
    "surgele": false,
-   "median": 18.542,
+   "median": 18.557,
    "enseignes": {
     "carrefour": {
      "bas": 14.25,
@@ -503,8 +507,8 @@
      "n": 75
     },
     "superu": {
-     "bas": 14.786,
-     "n": 13
+     "bas": 14.804,
+     "n": 14
     }
    }
   },
@@ -527,10 +531,10 @@
   },
   "poulet": {
    "base": "kg",
-   "n": 121,
+   "n": 125,
    "bas": 12.438,
    "surgele": false,
-   "median": 15.583,
+   "median": 15.667,
    "enseignes": {
     "inter": {
      "bas": 12.917,
@@ -538,7 +542,7 @@
     },
     "leclerc": {
      "bas": 12.375,
-     "n": 92
+     "n": 96
     }
    }
   },
@@ -578,7 +582,7 @@
   },
   "banane": {
    "base": "kg",
-   "n": 78,
+   "n": 79,
    "bas": 1.99,
    "surgele": false,
    "median": 1.99,
@@ -616,20 +620,20 @@
   },
   "patate": {
    "base": "kg",
-   "n": 42,
-   "bas": 2.365,
+   "n": 41,
+   "bas": 2.34,
    "surgele": false,
    "median": 2.79,
    "enseignes": {
     "inter": {
      "bas": 2.49,
-     "n": 10
+     "n": 9
     }
    }
   },
   "fruit": {
    "base": "kg",
-   "n": 82,
+   "n": 83,
    "bas": 2.69,
    "surgele": false,
    "median": 2.99,
@@ -646,18 +650,18 @@
   },
   "leg": {
    "base": "kg",
-   "n": 84,
+   "n": 81,
    "bas": 1.99,
    "surgele": false,
    "median": 1.99,
    "enseignes": {
     "carrefour": {
-     "bas": 1.955,
-     "n": 17
+     "bas": 1.982,
+     "n": 16
     },
     "inter": {
      "bas": 1.99,
-     "n": 10
+     "n": 9
     },
     "lidl": {
      "bas": 1.25,
@@ -667,10 +671,10 @@
   },
   "oignon": {
    "base": "kg",
-   "n": 19,
+   "n": 20,
    "bas": 1.69,
    "surgele": false,
-   "median": 2.33,
+   "median": 2.385,
    "enseignes": {}
   },
   "lardons": {
@@ -704,10 +708,10 @@
   },
   "creme": {
    "base": "kg",
-   "n": 337,
-   "bas": 4.045,
+   "n": 335,
+   "bas": 4.07,
    "surgele": false,
-   "median": 5.667,
+   "median": 5.7,
    "enseignes": {
     "auchan": {
      "bas": 4.94,
@@ -723,7 +727,7 @@
     },
     "leclerc": {
      "bas": 3.78,
-     "n": 194
+     "n": 192
     },
     "superu": {
      "bas": 4.589,
@@ -779,10 +783,10 @@
   },
   "hblanc": {
    "base": "kg",
-   "n": 65,
+   "n": 66,
    "bas": 1.943,
    "surgele": false,
-   "median": 2.486,
+   "median": 2.512,
    "enseignes": {
     "carrefour": {
      "bas": 2.125,
@@ -796,10 +800,10 @@
   },
   "poiscasse": {
    "base": "kg",
-   "n": 29,
+   "n": 30,
    "bas": 2.1,
    "surgele": false,
-   "median": 2.45,
+   "median": 2.465,
    "enseignes": {
     "leclerc": {
      "bas": 2.1,
@@ -847,7 +851,7 @@
   },
   "beurre": {
    "base": "kg",
-   "n": 235,
+   "n": 234,
    "bas": 9.4,
    "surgele": false,
    "median": 11.56,
@@ -865,8 +869,8 @@
      "n": 19
     },
     "leclerc": {
-     "bas": 7.71,
-     "n": 149
+     "bas": 7.72,
+     "n": 148
     },
     "superu": {
      "bas": 11.25,
@@ -889,10 +893,10 @@
   },
   "biere": {
    "base": "l",
-   "n": 51,
-   "bas": 3.136,
+   "n": 52,
+   "bas": 3.137,
    "surgele": false,
-   "median": 3.88,
+   "median": 3.92,
    "enseignes": {
     "carrefour": {
      "bas": 2.902,
@@ -923,14 +927,14 @@
   },
   "boeuf": {
    "base": "kg",
-   "n": 52,
-   "bas": 9.506,
+   "n": 54,
+   "bas": 9.39,
    "surgele": false,
    "median": 14.917,
    "enseignes": {
     "leclerc": {
-     "bas": 9.219,
-     "n": 32
+     "bas": 9.075,
+     "n": 34
     }
    }
   },
@@ -975,10 +979,10 @@
   },
   "confiture": {
    "base": "kg",
-   "n": 505,
+   "n": 506,
    "bas": 5.811,
    "surgele": false,
-   "median": 7.313,
+   "median": 7.319,
    "enseignes": {
     "auchan": {
      "bas": 5.912,
@@ -1008,10 +1012,10 @@
   },
   "cereales": {
    "base": "kg",
-   "n": 316,
-   "bas": 5.482,
+   "n": 315,
+   "bas": 5.46,
    "surgele": false,
-   "median": 7.42,
+   "median": 7.4,
    "enseignes": {
     "auchan": {
      "bas": 5.37,
@@ -1038,13 +1042,13 @@
   "baguette": {
    "base": "kg",
    "n": 104,
-   "bas": 1.44,
+   "bas": 1.712,
    "surgele": false,
-   "median": 3.382,
+   "median": 3.632,
    "enseignes": {
     "carrefour": {
      "bas": 4.36,
-     "n": 19
+     "n": 20
     },
     "inter": {
      "bas": 2.925,
@@ -1052,7 +1056,7 @@
     },
     "leclerc": {
      "bas": 1.4,
-     "n": 65
+     "n": 64
     }
    }
   },
